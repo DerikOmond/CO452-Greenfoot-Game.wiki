@@ -47,4 +47,6 @@ The game consists of two levels and in the first level player should try to avoi
 
 ![T3](https://github.com/DerikOmond/CO452-Greenfoot-Game/blob/9159759695c5a1fea3bb0c34e1cec701f464b19f/Game%20file/C0452-Game-Project/images/Screenshot%20(3).png)
 
+<h1> Evaluation </h1>
 
+The game can be played, run, and functions perfectly. It has the ability to shoot, move, change levels, show texts, and have the function of losing or winning etc. However, this game still needs to have some details and features developed, such as Magix and difficulty, as well as additional levels. We are ready to further develop this game so that it is an actual full-fledged, proper game. We learned a lot from this assignment and completed challenging yet enjoyable tasks.
