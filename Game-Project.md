@@ -40,8 +40,8 @@ The game consists of two levels and in the first level player should try to avoi
 ![undertale1](https://github.com/DerikOmond/CO452-Greenfoot-Game/blob/42308edc71c6d66cdc9643028e621fc23d823ebe/Game%20file/C0452-Game-Project/images/First%20undetale%20conv/1.gif)
 
 <h1> Game Testing </h1>
-![t1](https://github.com/DerikOmond/CO452-Greenfoot-Game/blob/9159759695c5a1fea3bb0c34e1cec701f464b19f/Game%20file/C0452-Game-Project/images/Screenshot%20(1).png)
-![t2](https://github.com/DerikOmond/CO452-Greenfoot-Game/blob/9159759695c5a1fea3bb0c34e1cec701f464b19f/Game%20file/C0452-Game-Project/images/Screenshot%20(2).png)
-![t3](https://github.com/DerikOmond/CO452-Greenfoot-Game/blob/9159759695c5a1fea3bb0c34e1cec701f464b19f/Game%20file/C0452-Game-Project/images/Screenshot%20(3).png)
+![T1](https://github.com/DerikOmond/CO452-Greenfoot-Game/blob/9159759695c5a1fea3bb0c34e1cec701f464b19f/Game%20file/C0452-Game-Project/images/Screenshot%20(1).png)
+![T2](https://github.com/DerikOmond/CO452-Greenfoot-Game/blob/9159759695c5a1fea3bb0c34e1cec701f464b19f/Game%20file/C0452-Game-Project/images/Screenshot%20(2).png)
+![T3](https://github.com/DerikOmond/CO452-Greenfoot-Game/blob/9159759695c5a1fea3bb0c34e1cec701f464b19f/Game%20file/C0452-Game-Project/images/Screenshot%20(3).png)
 
 
